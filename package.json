@@ -1,0 +1,58 @@
+{
+  "name": "@astra-lab-group/astra-dsh-sandbox",
+  "version": "0.1.0-alpha.1",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./plugin": {
+      "types": "./lib/types/plugin.d.ts",
+      "default": "./lib/plugin.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/**/*.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "src"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@deepseek-ai/cordis": "4.1.0",
+    "@deepseek-ai/dsh-sandbox": "0.2.2-rc.3",
+    "@deepseek-ai/schemastery": "3.19.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "The Astra Harness sandbox backend: capability matrix, Linux controls, experimental Seatbelt generator",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Astra-Lab-Group/astra-dsh-sandbox.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Astra-Lab-Group/astra-dsh-sandbox/issues"
+  },
+  "homepage": "https://github.com/Astra-Lab-Group/astra-dsh-sandbox#readme",
+  "upstream": {
+    "package": "@deepseek-ai/dsh-sandbox",
+    "synced": "0.2.2-rc.3",
+    "compat": ">=0.2.2-rc.3 <=0.2.2-rc.5"
+  }
+}

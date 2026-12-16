@@ -1,0 +1,46 @@
+# README.i18n.yaml — section record for the README language pair.
+# Regenerate with: python3 scripts/check-pairing.py --write
+# A section's hash changes when its content changes; a heading that is
+# renamed changes the pairing below. Either way the check fails until
+# re-recorded.
+
+pairs:
+  - en: Summary
+    zh: 概述
+  - en: Table of Contents
+    zh: 目录
+  - en: What it does
+    zh: 它做什么
+  - en: Use
+    zh: 用法
+  - en: Contract
+    zh: 契约
+  - en: Licence
+    zh: 许可证
+  - en: Dev Note
+    zh: 开发备注
+  - en: Model Experience
+    zh: 模型体验
+  - en: Known Limitations and Deferred Work
+    zh: 已知限制与延后工作
+en:
+  Summary: f5ddeff5b7e19012
+  Table of Contents: 2f7a6b8182d86780
+  What it does: 0c2d58f3f70b187a
+  Use: 6a73f14fcebc838c
+  Contract: 2733a85fbfdb7a14
+  Licence: a9f7e3fcb8f927c3
+  Dev Note: 5947afee0c31789c
+  Model Experience: d3033011f5f546ec
+  Known Limitations and Deferred Work: afb30b1177690d5e
+
+zh:
+  概述: 940b2176af83cbe4
+  目录: 12b5156eae3f0184
+  它做什么: 64556102a70299e7
+  用法: eb8b19446ae08e48
+  契约: 9385b838185d3410
+  许可证: e0d6b53012d3c857
+  开发备注: a90f2fb208e563a7
+  模型体验: dc3617ecf7ba2b6e
+  已知限制与延后工作: 907d63090ba63df3
